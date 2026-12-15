@@ -60,7 +60,7 @@ export function Header({
 
         <button
           type="button"
-          className="icon-btn header-task hidden md:grid min-[1180px]:hidden"
+          className="icon-btn header-task hidden md:grid min-[900px]:hidden"
           onClick={onOpenTasks}
           aria-label="Open today's tasks"
           title="Tasks"
@@ -73,7 +73,7 @@ export function Header({
 
         <button
           type="button"
-          className="icon-btn header-sound hidden md:grid min-[1180px]:hidden"
+          className="icon-btn header-sound hidden md:grid min-[900px]:hidden"
           onClick={onOpenSounds}
           aria-label="Open sound mix"
           title="Soundscape"

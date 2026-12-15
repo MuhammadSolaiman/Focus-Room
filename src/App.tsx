@@ -5,6 +5,8 @@ import { Landing } from './components/Landing'
 import {
   BarsIcon,
   ChartIcon,
+  ChevronLeftIcon,
+  ChevronRightIcon,
   ClockIcon,
   TaskIcon,
 } from './components/Icons'
@@ -28,18 +30,48 @@ import type { Preferences, ThemeId, TimerFinish, TimerSnapshot } from './lib/typ
 
 type PanelId = 'tasks' | 'sounds' | 'stats' | 'settings'
 type View = 'home' | 'room'
+type RailId = 'tasks' | 'sounds'
+type RailState = Record<RailId, boolean>
+
+const RAIL_KEY = 'focus-room.rails.v1'
+
+function loadRailState(): RailState {
+  try {
+    const raw = window.localStorage.getItem(RAIL_KEY)
+    if (raw) {
+      const parsed = JSON.parse(raw) as Partial<RailState>
+      return { tasks: parsed.tasks === true, sounds: parsed.sounds === true }
+    }
+  } catch {
+    // Ignore a damaged value.
+  }
+  return { tasks: false, sounds: false }
+}
 
 export default function App() {
   const { data, dispatch } = usePersistentState()
   const today = useToday()
   const [panel, setPanel] = useState<PanelId | null>(null)
   const [finish, setFinish] = useState<TimerFinish | null>(null)
+  const [minimized, setMinimized] = useState<RailState>(loadRailState)
   const [view, setView] = useState<View>(() =>
     window.location.hash.startsWith('#room') ? 'room' : 'home',
   )
   const [systemReduced, setSystemReduced] = useState(
     () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
   )
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(RAIL_KEY, JSON.stringify(minimized))
+    } catch {
+      // Storage can be full or blocked. The state still works in this tab.
+    }
+  }, [minimized])
+
+  const toggleRail = useCallback((id: RailId) => {
+    setMinimized((state) => ({ ...state, [id]: !state[id] }))
+  }, [])
 
   const { preferences } = data
   const room = themeById(preferences.theme)
@@ -262,9 +294,31 @@ export default function App() {
           onHome={openHome}
         />
 
-        <main className="room-main">
-          <aside className="rail rail-tasks">
-            <TaskPanel {...taskPanelProps} className="rail-panel" />
+        <main
+          className={`room-main${minimized.tasks ? ' is-tasks-min' : ''}${minimized.sounds ? ' is-sounds-min' : ''}`}
+        >
+          <aside className={`rail rail-tasks${minimized.tasks ? ' is-min' : ''}`}>
+            {minimized.tasks ? (
+              <button
+                type="button"
+                className="rail-restore"
+                onClick={() => toggleRail('tasks')}
+                aria-label="Open the tasks panel"
+                aria-expanded={false}
+                title="Open tasks"
+              >
+                <ChevronRightIcon className="h-[14px] w-[14px]" />
+                <TaskIcon className="h-[18px] w-[18px]" />
+                <span className="rail-restore-label">Tasks</span>
+              </button>
+            ) : (
+              <TaskPanel
+                {...taskPanelProps}
+                className="rail-panel"
+                onMinimize={() => toggleRail('tasks')}
+                minimizeSide="left"
+              />
+            )}
           </aside>
 
           <TimerStage
@@ -284,17 +338,34 @@ export default function App() {
             onOpenTasks={() => setPanel('tasks')}
           />
 
-          <aside className="rail rail-sound">
-            <SoundPanel
-              volumes={preferences.volumes}
-              soundOn={preferences.soundOn}
-              onToggleSound={audio.toggleSound}
-              onToggle={audio.toggleChannel}
-              onVolume={audio.setChannelVolume}
-              onMix={audio.applyMix}
-              audioError={audio.audioError}
-              className="rail-panel"
-            />
+          <aside className={`rail rail-sound${minimized.sounds ? ' is-min' : ''}`}>
+            {minimized.sounds ? (
+              <button
+                type="button"
+                className="rail-restore"
+                onClick={() => toggleRail('sounds')}
+                aria-label="Open the sound panel"
+                aria-expanded={false}
+                title="Open sound"
+              >
+                <ChevronLeftIcon className="h-[14px] w-[14px]" />
+                <BarsIcon className="h-[18px] w-[18px]" />
+                <span className="rail-restore-label">Sound</span>
+              </button>
+            ) : (
+              <SoundPanel
+                volumes={preferences.volumes}
+                soundOn={preferences.soundOn}
+                onToggleSound={audio.toggleSound}
+                onToggle={audio.toggleChannel}
+                onVolume={audio.setChannelVolume}
+                onMix={audio.applyMix}
+                audioError={audio.audioError}
+                className="rail-panel"
+                onMinimize={() => toggleRail('sounds')}
+                minimizeSide="right"
+              />
+            )}
           </aside>
         </main>
 

@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { formatDayLong } from '../lib/time'
 import type { Task } from '../lib/types'
-import { CheckIcon, PlusIcon, TrashIcon } from './Icons'
+import { CheckIcon, ChevronLeftIcon, ChevronRightIcon, PlusIcon, TrashIcon } from './Icons'
 
 interface TaskPanelProps {
   day: string
@@ -15,6 +15,8 @@ interface TaskPanelProps {
   onCarry: () => void
   className?: string
   showHead?: boolean
+  onMinimize?: () => void
+  minimizeSide?: 'left' | 'right'
 }
 
 export function TaskPanel({
@@ -29,6 +31,8 @@ export function TaskPanel({
   onCarry,
   className,
   showHead = true,
+  onMinimize,
+  minimizeSide = 'left',
 }: TaskPanelProps) {
   const [draft, setDraft] = useState('')
   const [estimate, setEstimate] = useState(1)
@@ -53,9 +57,26 @@ export function TaskPanel({
             <p className="eyebrow">Today</p>
             <h2 className="panel-title">{formatDayLong(day)}</h2>
           </div>
-          <span className="panel-count">
-            {tasks.length === 0 ? 'Empty' : `${done}/${tasks.length}`}
-          </span>
+          <div className="panel-head-actions">
+            <span className="panel-count">
+              {tasks.length === 0 ? 'Empty' : `${done}/${tasks.length}`}
+            </span>
+            {onMinimize && (
+              <button
+                type="button"
+                className="panel-min-btn"
+                onClick={onMinimize}
+                aria-label="Minimise the tasks panel"
+                title="Minimise"
+              >
+                {minimizeSide === 'left' ? (
+                  <ChevronLeftIcon className="h-[15px] w-[15px]" />
+                ) : (
+                  <ChevronRightIcon className="h-[15px] w-[15px]" />
+                )}
+              </button>
+            )}
+          </div>
         </header>
       )}
 

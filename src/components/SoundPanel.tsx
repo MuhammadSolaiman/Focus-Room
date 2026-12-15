@@ -1,6 +1,8 @@
 import type { CSSProperties, ComponentType, SVGProps } from 'react'
 import type { SoundId } from '../lib/types'
 import {
+  ChevronLeftIcon,
+  ChevronRightIcon,
   CupIcon,
   FlameIcon,
   LeafIcon,
@@ -22,6 +24,8 @@ interface SoundPanelProps {
   audioError?: string | null
   className?: string
   showHead?: boolean
+  onMinimize?: () => void
+  minimizeSide?: 'left' | 'right'
 }
 
 export function SoundSwitch({
@@ -73,6 +77,8 @@ export function SoundPanel({
   audioError,
   className,
   showHead = true,
+  onMinimize,
+  minimizeSide = 'right',
 }: SoundPanelProps) {
   return (
     <section className={`panel sound-panel${className ? ` ${className}` : ''}`} aria-label="Ambient sounds">
@@ -82,7 +88,24 @@ export function SoundPanel({
             <p className="eyebrow">Soundscape</p>
             <h2 className="panel-title">Set the air</h2>
           </div>
-          <SoundSwitch soundOn={soundOn} onToggleSound={onToggleSound} />
+          <div className="panel-head-actions">
+            <SoundSwitch soundOn={soundOn} onToggleSound={onToggleSound} />
+            {onMinimize && (
+              <button
+                type="button"
+                className="panel-min-btn"
+                onClick={onMinimize}
+                aria-label="Minimise the sound panel"
+                title="Minimise"
+              >
+                {minimizeSide === 'left' ? (
+                  <ChevronLeftIcon className="h-[15px] w-[15px]" />
+                ) : (
+                  <ChevronRightIcon className="h-[15px] w-[15px]" />
+                )}
+              </button>
+            )}
+          </div>
         </header>
       )}
 
