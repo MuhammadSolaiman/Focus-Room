@@ -119,7 +119,7 @@ export function useAmbientAudio(
   const applyMix = useCallback(() => {
     setPreference({
       volumes: { ...BALANCED_MIX },
-      masterVolume: 0.7,
+      masterVolume: 0.72,
       soundOn: true,
     })
     void startAudio()

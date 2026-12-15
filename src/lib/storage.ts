@@ -30,14 +30,14 @@ const DEFAULT_VOLUMES: Record<SoundId, number> = {
  * button applies this so nobody has to set eight sliders by hand.
  */
 export const BALANCED_MIX: Record<SoundId, number> = {
-  rain: 0.3,
+  rain: 0.4,
   stream: 0,
-  forest: 0.18,
+  forest: 0.22,
   fire: 0,
   cafe: 0,
-  waves: 0.22,
-  pad: 0.26,
-  brown: 0.12,
+  waves: 0.24,
+  pad: 0.2,
+  brown: 0.18,
 }
 
 export const DEFAULT_PREFERENCES: Preferences = {
