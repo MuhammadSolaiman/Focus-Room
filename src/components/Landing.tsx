@@ -37,7 +37,7 @@ const FEATURES = [
   {
     Icon: NoiseIcon,
     title: 'Sound you can shape',
-    copy: 'Layer rain, stream, forest, fire, café, waves, a warm pad and brown noise. Every sound is generated live in your browser.',
+    copy: 'Layer rain, stream, forest, fire, café, waves, a warm pad and brown noise. Each sound has its own character, and every one is bundled with the app.',
   },
   {
     Icon: TaskIcon,

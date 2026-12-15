@@ -57,12 +57,12 @@ interface SoundMeta {
 }
 
 const SOUNDS: SoundMeta[] = [
-  { id: 'rain', label: 'Rain', hint: 'Soft rain on the window', Icon: RainIcon },
-  { id: 'stream', label: 'Stream', hint: 'Clear running water', Icon: StreamIcon },
-  { id: 'forest', label: 'Forest', hint: 'Wind and distant birds', Icon: LeafIcon },
-  { id: 'fire', label: 'Fire', hint: 'A low crackling hearth', Icon: FlameIcon },
-  { id: 'cafe', label: 'Café', hint: 'A quiet room of voices', Icon: CupIcon },
-  { id: 'waves', label: 'Waves', hint: 'A slow shoreline', Icon: WaveIcon },
+  { id: 'rain', label: 'Rain', hint: 'Rain on leaves and ground', Icon: RainIcon },
+  { id: 'stream', label: 'Stream', hint: 'Water flowing over rocks', Icon: StreamIcon },
+  { id: 'forest', label: 'Forest', hint: 'A quiet forest with birds', Icon: LeafIcon },
+  { id: 'fire', label: 'Fire', hint: 'A crackling campfire', Icon: FlameIcon },
+  { id: 'cafe', label: 'Café', hint: 'A low café murmur', Icon: CupIcon },
+  { id: 'waves', label: 'Waves', hint: 'Waves on a shore', Icon: WaveIcon },
   { id: 'pad', label: 'Warm pad', hint: 'A slow, warm chord', Icon: PadIcon },
   { id: 'brown', label: 'Brown noise', hint: 'A steady hush', Icon: NoiseIcon },
 ]
@@ -155,7 +155,7 @@ export function SoundPanel({
       )}
 
       <footer className="panel-foot sound-foot">
-        <p>Mixed live in your browser. No files, no network.</p>
+        <p>Recorded loops are CC0 and bundled with the app. Pad and brown noise are made live.</p>
         {audioError && <p className="sound-error">{audioError}</p>}
       </footer>
     </section>

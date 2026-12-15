@@ -1,0 +1,14 @@
+Sound files used by Focus Room
+
+rain.ogg, rain.mp3, river.ogg, river.mp3, forest.ogg, forest.mp3,
+campfire.ogg, campfire.mp3, ocean.ogg, ocean.mp3
+  Source: SpritePilot Sound Effects Pack, Ambient loops
+  https://spritepilot.com/free-game-assets/sound-effects/ambient
+  License: CC0 1.0 Universal (public domain). No credit needed.
+
+cafe.ogg, cafe.mp3
+  Source: Mildly Useless, Cafe Murmur Loop (re-encoded to Ogg and MP3)
+  https://mildlyuseless.com/res/ambience-cafe-murmur-loop
+  License: CC0 1.0 Universal (public domain). No credit needed.
+
+The warm pad and brown noise are generated at runtime with the Web Audio API.
