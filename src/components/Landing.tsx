@@ -31,8 +31,8 @@ const FEATURES = [
   },
   {
     Icon: MarkIcon,
-    title: 'Four seasons, one calm',
-    copy: 'Autumn, monsoon, summer or winter. Each season has its own light, colour and slow-moving air.',
+    title: 'Five seasons, one calm',
+    copy: 'Spring, summer, monsoon, autumn or winter. Each season has its own light, colour and slow-moving air.',
   },
   {
     Icon: NoiseIcon,
@@ -160,7 +160,7 @@ export function Landing({ theme, animated, onTheme, onEnter, onEnterRoom }: Land
                 Make space for the work that <em>matters</em>.
               </h1>
               <p className="hero-copy">
-                Focus Room is a Pomodoro timer with four seasons, live ambient sound, a daily task
+                Focus Room is a Pomodoro timer with five seasons, live ambient sound, a daily task
                 list and a map of every focused minute. It is quiet, private and ready when you
                 are.
               </p>
@@ -243,7 +243,7 @@ export function Landing({ theme, animated, onTheme, onEnter, onEnterRoom }: Land
               <span>minutes of focus</span>
             </div>
             <div>
-              <strong>4</strong>
+              <strong>5</strong>
               <span>seasons to work in</span>
             </div>
             <div>
@@ -277,7 +277,7 @@ export function Landing({ theme, animated, onTheme, onEnter, onEnterRoom }: Land
           </section>
 
           <section className="landing-section" id="seasons">
-            <p className="eyebrow">Four seasons</p>
+            <p className="eyebrow">Five seasons</p>
             <h2 className="section-heading">Pick the season you work best in.</h2>
             <p className="section-lede">
               Each season changes the colours, the background motion and the mood of the timer. Your

@@ -289,7 +289,7 @@ export function SettingsSheet({
             <kbd>s</kbd> skip this session
           </li>
           <li>
-            <kbd>1</kbd>–<kbd>4</kbd> switch seasons
+            <kbd>1</kbd>–<kbd>5</kbd> switch seasons
           </li>
           <li>
             <kbd>esc</kbd> close a panel

@@ -44,6 +44,13 @@
     linear-gradient(170deg, #f6f2ea 0%, #f1ebe0 52%, #e9e1d3 100%);
 }
 
+.scene-bg-sky {
+  background:
+    radial-gradient(70% 55% at 78% 8%, rgba(255, 255, 255, 0.95), transparent 60%),
+    radial-gradient(90% 60% at 16% 88%, rgba(120, 168, 245, 0.22), transparent 62%),
+    linear-gradient(170deg, #f4f8fe 0%, #eaf1fb 50%, #dfeaf9 100%);
+}
+
 .scene-art {
   position: absolute;
   inset: 0;
@@ -190,6 +197,57 @@
   filter: blur(20px);
   animation: mist-drift 28s ease-in-out infinite alternate;
   pointer-events: none;
+}
+
+/* Spring */
+.scene-sky {
+  position: absolute;
+  inset: 0;
+}
+
+.scene-sun {
+  position: absolute;
+  top: 8%;
+  right: 12%;
+  width: 30vmin;
+  height: 30vmin;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 247, 214, 0.56) 34%,
+    rgba(164, 198, 250, 0.16) 62%,
+    transparent 72%
+  );
+  filter: blur(2px);
+  animation: lamp-flicker 16s ease-in-out infinite;
+}
+
+.scene-cloud {
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  filter: blur(18px);
+  animation: mist-drift 34s ease-in-out infinite alternate;
+}
+
+.scene-cloud-a {
+  top: 20%;
+  left: 6%;
+  width: 36vw;
+  height: 9vh;
+  max-height: 110px;
+}
+
+.scene-cloud-b {
+  top: 46%;
+  right: 4%;
+  width: 30vw;
+  height: 8vh;
+  max-height: 90px;
+  opacity: 0.8;
+  animation-duration: 42s;
+  animation-direction: alternate-reverse;
 }
 
 /* Minimal */

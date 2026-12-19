@@ -154,6 +154,42 @@
   --heat-4: #96452c;
 }
 
+[data-theme="sky"] {
+  --bg-0: #f2f6fc;
+  --bg-1: #e8eff9;
+  --ink: #172033;
+  --ink-soft: #3d4b66;
+  --muted: #6b7a94;
+  --line: rgba(23, 32, 51, 0.11);
+  --line-strong: rgba(23, 32, 51, 0.2);
+  --panel: rgba(255, 255, 255, 0.66);
+  --panel-shadow: 0 22px 50px -38px rgba(30, 60, 120, 0.35);
+  --hover: rgba(23, 32, 51, 0.05);
+  --active-bg: rgba(47, 111, 237, 0.09);
+  --field: rgba(255, 255, 255, 0.72);
+  --seg-active: rgba(23, 32, 51, 0.07);
+  --accent: #2f6fed;
+  --accent-bright: #5b8ef5;
+  --accent-deep: #1f4fb8;
+  --accent-contrast: #ffffff;
+  --accent-glow: rgba(47, 111, 237, 0.28);
+  --focus-ring: rgba(47, 111, 237, 0.18);
+  --backdrop: rgba(20, 35, 60, 0.3);
+  --sheet: #f8fbff;
+  --dock: rgba(240, 246, 255, 0.82);
+  --danger: #b03a2e;
+  --tooltip-bg: #1c2940;
+  --tooltip-ink: #f3f8ff;
+  --track-halo: rgba(23, 32, 51, 0.08);
+  --grain: 0.035;
+  --vignette: rgba(70, 100, 150, 0.16);
+  --heat-0: rgba(23, 32, 51, 0.07);
+  --heat-1: rgba(47, 111, 237, 0.22);
+  --heat-2: rgba(47, 111, 237, 0.42);
+  --heat-3: rgba(47, 111, 237, 0.64);
+  --heat-4: #275fd0;
+}
+
 /* ---------- Base ---------- */
 
 :root {
@@ -2487,6 +2523,10 @@ kbd {
 
 .history-theme[data-history-theme="minimal"] {
   background: #a8543a;
+}
+
+.history-theme[data-history-theme="sky"] {
+  background: #2f6fed;
 }
 
 .history-duration {

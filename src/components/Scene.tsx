@@ -2,13 +2,14 @@ import { useEffect, useRef } from 'react'
 import { THEMES } from '../lib/themes'
 import type { ThemeId } from '../lib/types'
 
-type ParticleKind = 'dust' | 'rain' | 'firefly' | 'still'
+type ParticleKind = 'dust' | 'rain' | 'firefly' | 'petal' | 'still'
 
 const KIND: Record<ThemeId, ParticleKind> = {
   cozy: 'dust',
   rainy: 'rain',
   forest: 'firefly',
   minimal: 'still',
+  sky: 'petal',
 }
 
 interface Particle {
@@ -36,7 +37,8 @@ const BOKEH = [
 ]
 
 function seed(kind: ParticleKind, width: number, height: number): Particle[] {
-  const count = kind === 'rain' ? 150 : kind === 'firefly' ? 26 : kind === 'dust' ? 46 : 0
+  const count =
+    kind === 'rain' ? 150 : kind === 'firefly' ? 26 : kind === 'dust' ? 46 : kind === 'petal' ? 28 : 0
   return Array.from({ length: count }, () => {
     if (kind === 'rain') {
       return {
@@ -60,6 +62,18 @@ function seed(kind: ParticleKind, width: number, height: number): Particle[] {
         alpha: 0.35 + Math.random() * 0.5,
         phase: Math.random() * Math.PI * 2,
         length: 0,
+      }
+    }
+    if (kind === 'petal') {
+      return {
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: 0.12 + Math.random() * 0.22,
+        vy: 0.22 + Math.random() * 0.34,
+        size: 2 + Math.random() * 2.6,
+        alpha: 0.18 + Math.random() * 0.34,
+        phase: Math.random() * Math.PI * 2,
+        length: 0.5 + Math.random() * 0.35,
       }
     }
     return {
@@ -126,6 +140,27 @@ export function Scene({ theme, animated }: { theme: ThemeId; animated: boolean }
             p.x = Math.random() * width
           }
           if (p.x < -20) p.x = width + 10
+        }
+        return
+      }
+
+      if (kind === 'petal') {
+        for (const p of particles) {
+          p.x += p.vx + Math.sin(time * 0.0005 + p.phase) * 0.22
+          p.y += p.vy
+          if (p.y > height + 14) {
+            p.y = -14
+            p.x = Math.random() * width
+          }
+          if (p.x > width + 14) p.x = -14
+          context.save()
+          context.translate(p.x, p.y)
+          context.rotate(Math.sin(time * 0.0006 + p.phase) * 0.9 + p.phase)
+          context.fillStyle = `rgba(84, 132, 232, ${p.alpha})`
+          context.beginPath()
+          context.ellipse(0, 0, p.size, p.size * p.length, 0, 0, Math.PI * 2)
+          context.fill()
+          context.restore()
         }
         return
       }
@@ -246,6 +281,14 @@ export function Scene({ theme, animated }: { theme: ThemeId; animated: boolean }
               />
             </svg>
             <div className="scene-lamp" />
+          </div>
+        )}
+
+        {theme === 'sky' && (
+          <div className="scene-sky">
+            <span className="scene-sun" />
+            <span className="scene-cloud scene-cloud-a" />
+            <span className="scene-cloud scene-cloud-b" />
           </div>
         )}
 

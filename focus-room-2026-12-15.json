@@ -1,0 +1,1570 @@
+{
+  "version": 1,
+  "preferences": {
+    "theme": "cozy",
+    "focus": 25,
+    "short": 5,
+    "long": 15,
+    "longBreakEvery": 4,
+    "autoStartBreaks": false,
+    "autoStartFocus": false,
+    "chime": true,
+    "reduceMotion": false,
+    "soundOn": false,
+    "masterVolume": 0.72,
+    "volumes": {
+      "rain": 0.4,
+      "stream": 0,
+      "forest": 0.22,
+      "fire": 0,
+      "cafe": 0,
+      "waves": 0.24,
+      "pad": 0.2,
+      "brown": 0.18
+    }
+  },
+  "tasksByDay": {
+    "2026-12-15": [
+      {
+        "id": "483fe873-14ef-476c-b407-47074f4d3dc0",
+        "title": "Operating Systems — lecture + problem set",
+        "estimate": 2,
+        "completedSessions": 2,
+        "done": true,
+        "createdAt": 1797300000000
+      },
+      {
+        "id": "bedafd21-3651-440a-8736-29cc4f5650c3",
+        "title": "Reply to client — feedback notes",
+        "estimate": 1,
+        "completedSessions": 1,
+        "done": true,
+        "createdAt": 1797300240000
+      },
+      {
+        "id": "9656a835-417e-408e-ba23-d5e8e34678bf",
+        "title": "Client: Atlas Café — homepage redesign",
+        "estimate": 3,
+        "completedSessions": 1,
+        "done": false,
+        "createdAt": 1797300480000
+      },
+      {
+        "id": "7f7e7afa-45c0-4d23-9830-b06de6cc5cd9",
+        "title": "Send invoice — November client work",
+        "estimate": 1,
+        "completedSessions": 0,
+        "done": false,
+        "createdAt": 1797300720000
+      },
+      {
+        "id": "d692dadd-c62c-4309-b0d1-cee12b2464a3",
+        "title": "Gym + 20 min walk",
+        "estimate": 1,
+        "completedSessions": 0,
+        "done": false,
+        "createdAt": 1797300960000
+      }
+    ]
+  },
+  "activeTaskByDay": {
+    "2026-12-15": "9656a835-417e-408e-ba23-d5e8e34678bf"
+  },
+  "sessions": [
+    {
+      "id": "af6960e3-dc56-4540-ab4e-b5fd49e71765",
+      "date": "2026-08-19",
+      "startedAt": 1787114280000,
+      "endedAt": 1787115780000,
+      "seconds": 1500,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "forest"
+    },
+    {
+      "id": "ca9ff41b-22d5-407a-8724-c499a6d36958",
+      "date": "2026-08-20",
+      "startedAt": 1787202600000,
+      "endedAt": 1787204100000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "forest"
+    },
+    {
+      "id": "949fc7ce-f15b-4486-a4a4-243152ebf800",
+      "date": "2026-08-22",
+      "startedAt": 1787375400000,
+      "endedAt": 1787376900000,
+      "seconds": 1500,
+      "taskTitle": "Client call — project scope",
+      "theme": "forest"
+    },
+    {
+      "id": "e6dd28ec-4ce8-4973-bf94-8166655a498c",
+      "date": "2026-08-23",
+      "startedAt": 1787464860000,
+      "endedAt": 1787466360000,
+      "seconds": 1500,
+      "taskTitle": "Upwork proposals — 3 sends",
+      "theme": "forest"
+    },
+    {
+      "id": "4248b751-e54d-4907-82b2-c1749ad50752",
+      "date": "2026-08-24",
+      "startedAt": 1787541000000,
+      "endedAt": 1787544000000,
+      "seconds": 3000,
+      "taskTitle": "Research: term paper sources",
+      "theme": "forest"
+    },
+    {
+      "id": "42c4e9de-a5ac-4545-b724-5db7220a0024",
+      "date": "2026-08-24",
+      "startedAt": 1787565900000,
+      "endedAt": 1787567400000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — Atlas Café",
+      "theme": "forest"
+    },
+    {
+      "id": "07fc708b-366d-4805-a24b-81ff1b2d775e",
+      "date": "2026-08-25",
+      "startedAt": 1787627880000,
+      "endedAt": 1787629380000,
+      "seconds": 1500,
+      "taskTitle": "Computer Networks — subnetting practice",
+      "theme": "forest"
+    },
+    {
+      "id": "2f94043d-d3e8-40d1-8086-437ad61d642d",
+      "date": "2026-08-25",
+      "startedAt": 1787654220000,
+      "endedAt": 1787655720000,
+      "seconds": 1500,
+      "taskTitle": "Client call — project scope",
+      "theme": "forest"
+    },
+    {
+      "id": "241f7999-3a00-40f6-b0c7-0335e422eadf",
+      "date": "2026-08-27",
+      "startedAt": 1787800140000,
+      "endedAt": 1787801640000,
+      "seconds": 1500,
+      "taskTitle": "Research: term paper sources",
+      "theme": "forest"
+    },
+    {
+      "id": "531c9d12-a2d7-47e0-a918-327be825ad60",
+      "date": "2026-08-27",
+      "startedAt": 1787826660000,
+      "endedAt": 1787828160000,
+      "seconds": 1500,
+      "taskTitle": "Follow up — pending invoice",
+      "theme": "forest"
+    },
+    {
+      "id": "f8c11053-530d-4283-8925-4daa43ba89e3",
+      "date": "2026-08-28",
+      "startedAt": 1787887020000,
+      "endedAt": 1787888520000,
+      "seconds": 1500,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "forest"
+    },
+    {
+      "id": "99b442b4-e22f-4ebe-890e-01e160196b0d",
+      "date": "2026-08-28",
+      "startedAt": 1787911560000,
+      "endedAt": 1787913060000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "forest"
+    },
+    {
+      "id": "49f4086f-d09b-4237-8656-ba946459de70",
+      "date": "2026-08-29",
+      "startedAt": 1787983320000,
+      "endedAt": 1787984820000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "forest"
+    },
+    {
+      "id": "f3e43061-d541-4633-bdf1-82d9d0048b27",
+      "date": "2026-08-31",
+      "startedAt": 1788149820000,
+      "endedAt": 1788152820000,
+      "seconds": 3000,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "forest"
+    },
+    {
+      "id": "e8ea8bdb-881e-471f-811c-0d2d371fa955",
+      "date": "2026-09-01",
+      "startedAt": 1788236640000,
+      "endedAt": 1788239640000,
+      "seconds": 3000,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "forest"
+    },
+    {
+      "id": "2b24841a-8ea8-4ca7-b187-cb3afe9ca5a8",
+      "date": "2026-09-02",
+      "startedAt": 1788323640000,
+      "endedAt": 1788325140000,
+      "seconds": 1500,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "forest"
+    },
+    {
+      "id": "574aaa66-3809-4f37-99dc-2d0acb06b538",
+      "date": "2026-09-03",
+      "startedAt": 1788411060000,
+      "endedAt": 1788414060000,
+      "seconds": 3000,
+      "taskTitle": "Client call — project scope",
+      "theme": "cozy"
+    },
+    {
+      "id": "42f22fc5-a7e2-47b5-a84c-3163aa0a83b2",
+      "date": "2026-09-04",
+      "startedAt": 1788495240000,
+      "endedAt": 1788496740000,
+      "seconds": 1500,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "forest"
+    },
+    {
+      "id": "7e4c21cb-f0c5-4596-a9db-a5b1cf1ebf80",
+      "date": "2026-09-05",
+      "startedAt": 1788585240000,
+      "endedAt": 1788588240000,
+      "seconds": 3000,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "forest"
+    },
+    {
+      "id": "0626f392-3c38-4cbc-aa56-d8b8f4dc6fb7",
+      "date": "2026-09-07",
+      "startedAt": 1788750060000,
+      "endedAt": 1788751560000,
+      "seconds": 1500,
+      "taskTitle": "Database Systems — SQL joins lab",
+      "theme": "forest"
+    },
+    {
+      "id": "9cd94934-db43-4bf9-9a30-4ef16f44d65f",
+      "date": "2026-09-07",
+      "startedAt": 1788776100000,
+      "endedAt": 1788779100000,
+      "seconds": 3000,
+      "taskTitle": "Upwork proposals — 3 sends",
+      "theme": "forest"
+    },
+    {
+      "id": "e016ff12-c8b3-476f-8439-27b924a55bec",
+      "date": "2026-09-08",
+      "startedAt": 1788843000000,
+      "endedAt": 1788846000000,
+      "seconds": 3000,
+      "taskTitle": "Statistics — hypothesis testing",
+      "theme": "forest"
+    },
+    {
+      "id": "9f007db6-8657-4546-bb4d-0418d2d462e1",
+      "date": "2026-09-09",
+      "startedAt": 1788930060000,
+      "endedAt": 1788931560000,
+      "seconds": 1500,
+      "taskTitle": "Revenue sheet — monthly update",
+      "theme": "cozy"
+    },
+    {
+      "id": "35c8bd0c-b2e1-4e84-b46b-634944a06763",
+      "date": "2026-09-10",
+      "startedAt": 1789014720000,
+      "endedAt": 1789017720000,
+      "seconds": 3000,
+      "taskTitle": "Research: term paper sources",
+      "theme": "forest"
+    },
+    {
+      "id": "061416c0-a028-4470-895f-4faf582ce9e9",
+      "date": "2026-09-12",
+      "startedAt": 1789192980000,
+      "endedAt": 1789194480000,
+      "seconds": 1500,
+      "taskTitle": "Evening walk + reset",
+      "theme": "forest"
+    },
+    {
+      "id": "ff6f44e0-0f2b-4515-a5b4-82fb8aa633d8",
+      "date": "2026-09-13",
+      "startedAt": 1789276200000,
+      "endedAt": 1789277700000,
+      "seconds": 1500,
+      "taskTitle": "Pricing page copy — own studio",
+      "theme": "forest"
+    },
+    {
+      "id": "dc949d7b-23f4-467c-9294-7b4f27c632b5",
+      "date": "2026-09-14",
+      "startedAt": 1789359900000,
+      "endedAt": 1789361400000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "forest"
+    },
+    {
+      "id": "c22b5b4c-c1bc-4cfd-b57d-acf5cfeb8bc8",
+      "date": "2026-09-15",
+      "startedAt": 1789449960000,
+      "endedAt": 1789452960000,
+      "seconds": 3000,
+      "taskTitle": "Computer Networks — subnetting practice",
+      "theme": "forest"
+    },
+    {
+      "id": "fef850b1-460e-4d6f-abc2-bf76519418ad",
+      "date": "2026-09-16",
+      "startedAt": 1789535760000,
+      "endedAt": 1789537260000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — problem set",
+      "theme": "forest"
+    },
+    {
+      "id": "4423ab44-a31a-4682-93f1-d17fd2409648",
+      "date": "2026-09-17",
+      "startedAt": 1789621020000,
+      "endedAt": 1789622520000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — problem set",
+      "theme": "forest"
+    },
+    {
+      "id": "e6721f7c-f33d-4f7e-81f8-7838d92ded7f",
+      "date": "2026-09-18",
+      "startedAt": 1789708200000,
+      "endedAt": 1789711200000,
+      "seconds": 3000,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "forest"
+    },
+    {
+      "id": "c1e58478-a51d-49dc-a9f7-3879838d1a3e",
+      "date": "2026-09-21",
+      "startedAt": 1789964580000,
+      "endedAt": 1789966080000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — past paper questions",
+      "theme": "forest"
+    },
+    {
+      "id": "af61177b-add3-46c6-b1ca-dfba97e1addd",
+      "date": "2026-09-22",
+      "startedAt": 1790046600000,
+      "endedAt": 1790049600000,
+      "seconds": 3000,
+      "taskTitle": "Research: term paper sources",
+      "theme": "forest"
+    },
+    {
+      "id": "01c3b3e4-af3a-419b-af54-dafad5c066a1",
+      "date": "2026-09-22",
+      "startedAt": 1790071860000,
+      "endedAt": 1790074860000,
+      "seconds": 3000,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "forest"
+    },
+    {
+      "id": "3f1c8d31-8a0e-4d06-b492-bef25cbecb52",
+      "date": "2026-09-24",
+      "startedAt": 1790223780000,
+      "endedAt": 1790226780000,
+      "seconds": 3000,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "forest"
+    },
+    {
+      "id": "1b1ccb89-5c5d-497d-8399-cff7a2174589",
+      "date": "2026-09-28",
+      "startedAt": 1790564340000,
+      "endedAt": 1790565840000,
+      "seconds": 1500,
+      "taskTitle": "Computer Networks — subnetting practice",
+      "theme": "forest"
+    },
+    {
+      "id": "65cc1511-ced0-40d0-8687-53c95616b913",
+      "date": "2026-09-28",
+      "startedAt": 1790591940000,
+      "endedAt": 1790593440000,
+      "seconds": 1500,
+      "taskTitle": "Follow up — pending invoice",
+      "theme": "forest"
+    },
+    {
+      "id": "1030d063-b1fd-4da0-a4af-a0839b110a06",
+      "date": "2026-09-29",
+      "startedAt": 1790654880000,
+      "endedAt": 1790656380000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "forest"
+    },
+    {
+      "id": "e678fae1-ed1c-466a-8d0f-e588a8a630dc",
+      "date": "2026-09-30",
+      "startedAt": 1790745660000,
+      "endedAt": 1790747160000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "forest"
+    },
+    {
+      "id": "86ef6f61-740d-4074-aecb-7c975866ce02",
+      "date": "2026-10-01",
+      "startedAt": 1790829120000,
+      "endedAt": 1790830620000,
+      "seconds": 1500,
+      "taskTitle": "Statistics — hypothesis testing",
+      "theme": "cozy"
+    },
+    {
+      "id": "e6d8954b-bfcb-4edb-a43c-98a336c449a9",
+      "date": "2026-10-02",
+      "startedAt": 1790917380000,
+      "endedAt": 1790918880000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — landing page",
+      "theme": "cozy"
+    },
+    {
+      "id": "8794d5b6-28a0-44e8-9856-433d885b5402",
+      "date": "2026-10-04",
+      "startedAt": 1791092280000,
+      "endedAt": 1791093780000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "8dd3def9-e668-43cc-bb25-81635707b757",
+      "date": "2026-10-05",
+      "startedAt": 1791168900000,
+      "endedAt": 1791171900000,
+      "seconds": 3000,
+      "taskTitle": "Online class — Marketing Fundamentals",
+      "theme": "cozy"
+    },
+    {
+      "id": "4c34fc8a-a7cf-451e-8be8-fc2d1ec54efd",
+      "date": "2026-10-05",
+      "startedAt": 1791196080000,
+      "endedAt": 1791197580000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "cozy"
+    },
+    {
+      "id": "8cacaabe-f896-4fb1-a6e3-4c4e61beba3f",
+      "date": "2026-10-06",
+      "startedAt": 1791263160000,
+      "endedAt": 1791264660000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "6ae9057c-edd4-418d-9f04-a885d52dc9a5",
+      "date": "2026-10-08",
+      "startedAt": 1791433200000,
+      "endedAt": 1791434700000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Marketing Fundamentals",
+      "theme": "cozy"
+    },
+    {
+      "id": "c53dfa30-0317-4135-994f-49bf1821f92c",
+      "date": "2026-10-09",
+      "startedAt": 1791514320000,
+      "endedAt": 1791515820000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "cozy"
+    },
+    {
+      "id": "e26c67d0-e6ec-4308-96ac-1fd91b640a9d",
+      "date": "2026-10-09",
+      "startedAt": 1791541140000,
+      "endedAt": 1791542640000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "3eb0a336-41b7-41bb-bbde-21b6eba43879",
+      "date": "2026-10-12",
+      "startedAt": 1791773100000,
+      "endedAt": 1791776100000,
+      "seconds": 3000,
+      "taskTitle": "Statistics — hypothesis testing",
+      "theme": "cozy"
+    },
+    {
+      "id": "bab36b5c-81a9-49ee-bcd1-80e31751bdcb",
+      "date": "2026-10-12",
+      "startedAt": 1791800940000,
+      "endedAt": 1791802440000,
+      "seconds": 1500,
+      "taskTitle": "Client: Horizon Gym — booking form",
+      "theme": "cozy"
+    },
+    {
+      "id": "aa729a21-238b-4f0d-bdd8-0c768a2cc7ec",
+      "date": "2026-10-13",
+      "startedAt": 1791860280000,
+      "endedAt": 1791863280000,
+      "seconds": 3000,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "cozy"
+    },
+    {
+      "id": "095cf59a-8feb-4f13-8c8b-eac5b65351d3",
+      "date": "2026-10-13",
+      "startedAt": 1791887880000,
+      "endedAt": 1791889380000,
+      "seconds": 1500,
+      "taskTitle": "Client call — project scope",
+      "theme": "cozy"
+    },
+    {
+      "id": "cc6db7b6-d410-47ad-ba32-1c8b040c59df",
+      "date": "2026-10-14",
+      "startedAt": 1791947760000,
+      "endedAt": 1791949260000,
+      "seconds": 1500,
+      "taskTitle": "Statistics — hypothesis testing",
+      "theme": "cozy"
+    },
+    {
+      "id": "81dbf614-f413-4f7e-a0f5-20d861a43597",
+      "date": "2026-10-14",
+      "startedAt": 1791973980000,
+      "endedAt": 1791975480000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — November client work",
+      "theme": "cozy"
+    },
+    {
+      "id": "fe3a39c9-95c4-48e9-98d1-f3b3e0111180",
+      "date": "2026-10-15",
+      "startedAt": 1792039740000,
+      "endedAt": 1792041240000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "cozy"
+    },
+    {
+      "id": "5638b942-c9e2-4cdb-b4f6-9f287d95bd71",
+      "date": "2026-10-16",
+      "startedAt": 1792127340000,
+      "endedAt": 1792128840000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "rainy"
+    },
+    {
+      "id": "1fdc7c8f-5476-4505-9498-4c0cd1090902",
+      "date": "2026-10-20",
+      "startedAt": 1792469640000,
+      "endedAt": 1792471140000,
+      "seconds": 1500,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "cozy"
+    },
+    {
+      "id": "f5d914ea-e265-4eca-9a7b-f4b7b5f8dc74",
+      "date": "2026-10-22",
+      "startedAt": 1792638120000,
+      "endedAt": 1792641120000,
+      "seconds": 3000,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "cozy"
+    },
+    {
+      "id": "0cfa5f92-8789-483e-abc2-e594fdb1fd8b",
+      "date": "2026-10-22",
+      "startedAt": 1792655520000,
+      "endedAt": 1792657020000,
+      "seconds": 1500,
+      "taskTitle": "Database Systems — SQL joins lab",
+      "theme": "cozy"
+    },
+    {
+      "id": "985fe0d0-3abd-493c-be33-70c04e1ac871",
+      "date": "2026-10-22",
+      "startedAt": 1792664340000,
+      "endedAt": 1792665840000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "cozy"
+    },
+    {
+      "id": "ae318786-e029-4c91-b033-a0c4e66f81fe",
+      "date": "2026-10-23",
+      "startedAt": 1792724280000,
+      "endedAt": 1792727280000,
+      "seconds": 3000,
+      "taskTitle": "Statistics — hypothesis testing",
+      "theme": "cozy"
+    },
+    {
+      "id": "19f4bd83-3bfb-4fdd-9a61-6472da449b57",
+      "date": "2026-10-23",
+      "startedAt": 1792742580000,
+      "endedAt": 1792744080000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Marketing Fundamentals",
+      "theme": "cozy"
+    },
+    {
+      "id": "76811d9e-9a8f-46db-9416-6f4d06e76c22",
+      "date": "2026-10-23",
+      "startedAt": 1792752420000,
+      "endedAt": 1792755420000,
+      "seconds": 3000,
+      "taskTitle": "Client: Horizon Gym — booking form",
+      "theme": "cozy"
+    },
+    {
+      "id": "4066c46b-c843-46d9-9d32-6657215c5a3c",
+      "date": "2026-10-24",
+      "startedAt": 1792818720000,
+      "endedAt": 1792820220000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "a1f7f833-2396-4227-84a0-d22acb18871b",
+      "date": "2026-10-26",
+      "startedAt": 1792982880000,
+      "endedAt": 1792984380000,
+      "seconds": 1500,
+      "taskTitle": "Statistics — hypothesis testing",
+      "theme": "cozy"
+    },
+    {
+      "id": "e46f9fa9-4b07-4ad7-9196-b841b4a9b142",
+      "date": "2026-10-26",
+      "startedAt": 1793011320000,
+      "endedAt": 1793012820000,
+      "seconds": 1500,
+      "taskTitle": "Client: Horizon Gym — booking form",
+      "theme": "cozy"
+    },
+    {
+      "id": "5129687d-7c97-4841-a2ee-b10d847f8bc1",
+      "date": "2026-10-27",
+      "startedAt": 1793070780000,
+      "endedAt": 1793072280000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — past paper questions",
+      "theme": "rainy"
+    },
+    {
+      "id": "c94dbc69-5a99-4106-acac-c9e668af1bc9",
+      "date": "2026-10-27",
+      "startedAt": 1793086800000,
+      "endedAt": 1793088300000,
+      "seconds": 1500,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "rainy"
+    },
+    {
+      "id": "2d2352cd-ee27-4554-acdd-6b0932599218",
+      "date": "2026-10-27",
+      "startedAt": 1793095920000,
+      "endedAt": 1793097420000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "rainy"
+    },
+    {
+      "id": "3b34ad2a-ceb6-4795-8806-3d399a7d936b",
+      "date": "2026-10-28",
+      "startedAt": 1793156340000,
+      "endedAt": 1793157840000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "cozy"
+    },
+    {
+      "id": "dd395001-73c3-4723-ac0d-793b597571f0",
+      "date": "2026-10-28",
+      "startedAt": 1793174700000,
+      "endedAt": 1793176200000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Financial Accounting",
+      "theme": "cozy"
+    },
+    {
+      "id": "035dcd2d-ddb5-43c8-9a0c-0e4de6b44974",
+      "date": "2026-10-28",
+      "startedAt": 1793182260000,
+      "endedAt": 1793183760000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "cozy"
+    },
+    {
+      "id": "9e0f5c5c-6e2c-4235-8b14-ecb5d433d774",
+      "date": "2026-10-29",
+      "startedAt": 1793242680000,
+      "endedAt": 1793245680000,
+      "seconds": 3000,
+      "taskTitle": "Online class — Marketing Fundamentals",
+      "theme": "cozy"
+    },
+    {
+      "id": "6c3a369b-29a0-4923-a80d-e12a02cbf618",
+      "date": "2026-10-29",
+      "startedAt": 1793260200000,
+      "endedAt": 1793261700000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "cozy"
+    },
+    {
+      "id": "d7344533-1d30-4ef4-aacb-bc0e22139618",
+      "date": "2026-10-29",
+      "startedAt": 1793268660000,
+      "endedAt": 1793270160000,
+      "seconds": 1500,
+      "taskTitle": "Pricing page copy — own studio",
+      "theme": "cozy"
+    },
+    {
+      "id": "fb2228a8-0780-4e7e-a56a-ee4dad394b3b",
+      "date": "2026-10-30",
+      "startedAt": 1793328660000,
+      "endedAt": 1793331660000,
+      "seconds": 3000,
+      "taskTitle": "Recorded lecture — Software Engineering",
+      "theme": "cozy"
+    },
+    {
+      "id": "7cd2cec4-a6a6-4c9f-b70e-cb635a61ba66",
+      "date": "2026-10-30",
+      "startedAt": 1793354760000,
+      "endedAt": 1793356260000,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — homepage redesign",
+      "theme": "cozy"
+    },
+    {
+      "id": "1974ab28-aa63-4c8f-a410-1f131b0e3828",
+      "date": "2026-10-31",
+      "startedAt": 1793426040000,
+      "endedAt": 1793429040000,
+      "seconds": 3000,
+      "taskTitle": "Send invoice — Atlas Café",
+      "theme": "cozy"
+    },
+    {
+      "id": "b6c380d5-6366-48d4-bbce-8199c2541a30",
+      "date": "2026-11-01",
+      "startedAt": 1793511300000,
+      "endedAt": 1793512800000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — November client work",
+      "theme": "rainy"
+    },
+    {
+      "id": "a5b7d3bc-0ed3-4348-b3f5-3887501daddb",
+      "date": "2026-11-02",
+      "startedAt": 1793589120000,
+      "endedAt": 1793590620000,
+      "seconds": 1500,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "rainy"
+    },
+    {
+      "id": "59362751-4227-49bd-ab4e-eea600a49971",
+      "date": "2026-11-02",
+      "startedAt": 1793615520000,
+      "endedAt": 1793618520000,
+      "seconds": 3000,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "rainy"
+    },
+    {
+      "id": "f3d0486b-99a9-49cf-9044-fd06871a31cd",
+      "date": "2026-11-03",
+      "startedAt": 1793674860000,
+      "endedAt": 1793676360000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "rainy"
+    },
+    {
+      "id": "559a86d0-1d9f-4a3f-a2a7-6bc402bbbbaf",
+      "date": "2026-11-03",
+      "startedAt": 1793700780000,
+      "endedAt": 1793702280000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "rainy"
+    },
+    {
+      "id": "572c4ac3-f8b8-42dd-a94b-61d6ea25ee7f",
+      "date": "2026-11-04",
+      "startedAt": 1793760780000,
+      "endedAt": 1793763780000,
+      "seconds": 3000,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "rainy"
+    },
+    {
+      "id": "db7951b0-3d30-4541-9d06-8603c340935b",
+      "date": "2026-11-04",
+      "startedAt": 1793779260000,
+      "endedAt": 1793780760000,
+      "seconds": 1500,
+      "taskTitle": "Research: term paper sources",
+      "theme": "rainy"
+    },
+    {
+      "id": "45623ae4-5b13-4fd7-ab50-c6a7b4c14f7b",
+      "date": "2026-11-04",
+      "startedAt": 1793788680000,
+      "endedAt": 1793790180000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — Atlas Café",
+      "theme": "rainy"
+    },
+    {
+      "id": "0784d422-1941-428a-8c49-fc2f2c33b339",
+      "date": "2026-11-05",
+      "startedAt": 1793847360000,
+      "endedAt": 1793848860000,
+      "seconds": 1500,
+      "taskTitle": "Research: term paper sources",
+      "theme": "rainy"
+    },
+    {
+      "id": "24713b19-1cd5-441f-a69b-513508cf5dd7",
+      "date": "2026-11-05",
+      "startedAt": 1793873640000,
+      "endedAt": 1793875140000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — November client work",
+      "theme": "rainy"
+    },
+    {
+      "id": "e4b933a0-c8d4-441d-9aea-a9bae4d6ebfa",
+      "date": "2026-11-06",
+      "startedAt": 1793933400000,
+      "endedAt": 1793934900000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Marketing Fundamentals",
+      "theme": "rainy"
+    },
+    {
+      "id": "16e2e840-95eb-411b-8ab9-4a039a6effb2",
+      "date": "2026-11-06",
+      "startedAt": 1793959860000,
+      "endedAt": 1793961360000,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — homepage redesign",
+      "theme": "rainy"
+    },
+    {
+      "id": "8a4d40e2-461e-4b62-beb9-5ab2ac8fc2ed",
+      "date": "2026-11-09",
+      "startedAt": 1794193680000,
+      "endedAt": 1794195180000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "rainy"
+    },
+    {
+      "id": "9fa2f565-bc27-4c33-98c7-d90e1717f057",
+      "date": "2026-11-09",
+      "startedAt": 1794210720000,
+      "endedAt": 1794212220000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "rainy"
+    },
+    {
+      "id": "febd062d-d275-4d15-a077-fe61ea88adb1",
+      "date": "2026-11-09",
+      "startedAt": 1794220020000,
+      "endedAt": 1794221520000,
+      "seconds": 1500,
+      "taskTitle": "Proposal: new logo project",
+      "theme": "rainy"
+    },
+    {
+      "id": "b5457888-ae5e-4729-87fa-09c994875446",
+      "date": "2026-11-10",
+      "startedAt": 1794278700000,
+      "endedAt": 1794280200000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "rainy"
+    },
+    {
+      "id": "72b52e2d-183f-4d17-a0d6-07d56a42da55",
+      "date": "2026-11-10",
+      "startedAt": 1794298380000,
+      "endedAt": 1794299880000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Financial Accounting",
+      "theme": "rainy"
+    },
+    {
+      "id": "b6fa3909-6aa7-4812-a4bb-9cc2acd6cc1f",
+      "date": "2026-11-10",
+      "startedAt": 1794306960000,
+      "endedAt": 1794308460000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — landing page",
+      "theme": "rainy"
+    },
+    {
+      "id": "6c1bd0fc-0fa9-4a50-acc2-3cbc36aece0d",
+      "date": "2026-11-11",
+      "startedAt": 1794366360000,
+      "endedAt": 1794367860000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "2b2e967d-d975-41d7-85d5-3b55ab51d98b",
+      "date": "2026-11-11",
+      "startedAt": 1794392580000,
+      "endedAt": 1794394080000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "cozy"
+    },
+    {
+      "id": "448eb16d-10cb-47e6-a198-d3f2285990f0",
+      "date": "2026-11-12",
+      "startedAt": 1794452160000,
+      "endedAt": 1794453660000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "rainy"
+    },
+    {
+      "id": "037ac138-e308-418e-ba02-9d0ffd011c4a",
+      "date": "2026-11-12",
+      "startedAt": 1794478560000,
+      "endedAt": 1794481560000,
+      "seconds": 3000,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "rainy"
+    },
+    {
+      "id": "4d4e6a36-b8b5-49c3-9476-8e2b5215063d",
+      "date": "2026-11-13",
+      "startedAt": 1794538680000,
+      "endedAt": 1794540180000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Business Communication",
+      "theme": "rainy"
+    },
+    {
+      "id": "84715418-5a01-448f-98ad-8e785b50fb8c",
+      "date": "2026-11-13",
+      "startedAt": 1794556020000,
+      "endedAt": 1794557520000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — past paper questions",
+      "theme": "rainy"
+    },
+    {
+      "id": "a8520e73-f317-4b5b-b867-eaf42fd43db9",
+      "date": "2026-11-13",
+      "startedAt": 1794566640000,
+      "endedAt": 1794569640000,
+      "seconds": 3000,
+      "taskTitle": "Revenue sheet — monthly update",
+      "theme": "rainy"
+    },
+    {
+      "id": "5a69e8df-cd4a-46a2-89c8-1451633fce0d",
+      "date": "2026-11-14",
+      "startedAt": 1794633960000,
+      "endedAt": 1794635460000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "rainy"
+    },
+    {
+      "id": "da435f38-4082-4804-b500-1313d8a5b12c",
+      "date": "2026-11-15",
+      "startedAt": 1794719400000,
+      "endedAt": 1794720900000,
+      "seconds": 1500,
+      "taskTitle": "Proposal: new logo project",
+      "theme": "rainy"
+    },
+    {
+      "id": "fdebd409-0aa2-4775-80fa-7b773809f6fb",
+      "date": "2026-11-16",
+      "startedAt": 1794798900000,
+      "endedAt": 1794800400000,
+      "seconds": 1500,
+      "taskTitle": "Research: term paper sources",
+      "theme": "rainy"
+    },
+    {
+      "id": "63a39554-cb7e-4b6a-9185-6562194bbd28",
+      "date": "2026-11-16",
+      "startedAt": 1794824640000,
+      "endedAt": 1794826140000,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — homepage redesign",
+      "theme": "rainy"
+    },
+    {
+      "id": "1c4cf4eb-1371-4a1b-911c-f08ba3cb9aa2",
+      "date": "2026-11-17",
+      "startedAt": 1794885300000,
+      "endedAt": 1794888300000,
+      "seconds": 3000,
+      "taskTitle": "Database Systems — SQL joins lab",
+      "theme": "rainy"
+    },
+    {
+      "id": "a84da0b9-2460-43c3-a9f7-5c70ffd0f5f6",
+      "date": "2026-11-17",
+      "startedAt": 1794911460000,
+      "endedAt": 1794912960000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "rainy"
+    },
+    {
+      "id": "6734959e-daab-4b74-be03-18292e77a8cc",
+      "date": "2026-11-18",
+      "startedAt": 1794970380000,
+      "endedAt": 1794971880000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "cozy"
+    },
+    {
+      "id": "e046aaff-c1f4-4ab3-af3b-2c14052baa67",
+      "date": "2026-11-18",
+      "startedAt": 1794997680000,
+      "endedAt": 1794999180000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "b7a68299-780b-46be-897b-d65645bc83e4",
+      "date": "2026-11-19",
+      "startedAt": 1795057320000,
+      "endedAt": 1795058820000,
+      "seconds": 1500,
+      "taskTitle": "Research: term paper sources",
+      "theme": "rainy"
+    },
+    {
+      "id": "cc27ecbc-a202-434b-a24a-bf29401dc86c",
+      "date": "2026-11-19",
+      "startedAt": 1795074900000,
+      "endedAt": 1795076400000,
+      "seconds": 1500,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "rainy"
+    },
+    {
+      "id": "ac48426b-af0b-4839-90d8-556aab010b6b",
+      "date": "2026-11-19",
+      "startedAt": 1795084020000,
+      "endedAt": 1795085520000,
+      "seconds": 1500,
+      "taskTitle": "Client: Horizon Gym — booking form",
+      "theme": "rainy"
+    },
+    {
+      "id": "dace659d-b08c-4bce-8d26-bf57f440176b",
+      "date": "2026-11-20",
+      "startedAt": 1795144380000,
+      "endedAt": 1795145880000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — problem set",
+      "theme": "rainy"
+    },
+    {
+      "id": "cd298388-7475-4b05-8756-7fd401859d14",
+      "date": "2026-11-20",
+      "startedAt": 1795169940000,
+      "endedAt": 1795171440000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — landing page",
+      "theme": "rainy"
+    },
+    {
+      "id": "2541be13-9b10-4021-8ed4-9edc50956361",
+      "date": "2026-11-21",
+      "startedAt": 1795238340000,
+      "endedAt": 1795239840000,
+      "seconds": 1500,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "rainy"
+    },
+    {
+      "id": "249d358f-89b4-4aa6-9e9c-b1f25d03edf1",
+      "date": "2026-11-23",
+      "startedAt": 1795402380000,
+      "endedAt": 1795403880000,
+      "seconds": 1500,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "rainy"
+    },
+    {
+      "id": "e52b0711-ddd4-44c2-b94a-8d7d5035eaa5",
+      "date": "2026-11-23",
+      "startedAt": 1795421100000,
+      "endedAt": 1795424100000,
+      "seconds": 3000,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "rainy"
+    },
+    {
+      "id": "e71cbf5a-956d-4609-bb63-bcc160e41af4",
+      "date": "2026-11-23",
+      "startedAt": 1795429140000,
+      "endedAt": 1795430640000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — Atlas Café",
+      "theme": "rainy"
+    },
+    {
+      "id": "582a0399-789c-4b67-836d-a7321e4cc215",
+      "date": "2026-11-24",
+      "startedAt": 1795490100000,
+      "endedAt": 1795491600000,
+      "seconds": 1500,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "rainy"
+    },
+    {
+      "id": "a75eacc4-3fbe-4f7e-9bae-0b43ce8d0896",
+      "date": "2026-11-24",
+      "startedAt": 1795515480000,
+      "endedAt": 1795516980000,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — homepage redesign",
+      "theme": "rainy"
+    },
+    {
+      "id": "248ae630-bf8a-458b-9a61-004de71eb797",
+      "date": "2026-11-25",
+      "startedAt": 1795576740000,
+      "endedAt": 1795578240000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "rainy"
+    },
+    {
+      "id": "76e0ad05-9cf7-4f96-8661-a4594f7b7456",
+      "date": "2026-11-25",
+      "startedAt": 1795602540000,
+      "endedAt": 1795604040000,
+      "seconds": 1500,
+      "taskTitle": "Client call — project scope",
+      "theme": "rainy"
+    },
+    {
+      "id": "6596b5b8-4ed3-4592-97c9-e3480feeddfd",
+      "date": "2026-11-26",
+      "startedAt": 1795663140000,
+      "endedAt": 1795666140000,
+      "seconds": 3000,
+      "taskTitle": "Computer Networks — subnetting practice",
+      "theme": "rainy"
+    },
+    {
+      "id": "c81245b0-64ca-4b6f-b765-1dbe48b11ece",
+      "date": "2026-11-26",
+      "startedAt": 1795688520000,
+      "endedAt": 1795691520000,
+      "seconds": 3000,
+      "taskTitle": "Upwork proposals — 3 sends",
+      "theme": "rainy"
+    },
+    {
+      "id": "e85d8f3d-af0d-4f35-8160-0cfad818b025",
+      "date": "2026-11-27",
+      "startedAt": 1795749300000,
+      "endedAt": 1795752300000,
+      "seconds": 3000,
+      "taskTitle": "Linear Algebra — eigenvalues practice",
+      "theme": "rainy"
+    },
+    {
+      "id": "30097a77-7362-41c7-a672-bcd3e65ca6c3",
+      "date": "2026-11-27",
+      "startedAt": 1795775220000,
+      "endedAt": 1795776720000,
+      "seconds": 1500,
+      "taskTitle": "Pricing page copy — own studio",
+      "theme": "rainy"
+    },
+    {
+      "id": "252db801-8ab9-4bdd-be32-f64782f5541b",
+      "date": "2026-11-28",
+      "startedAt": 1795846020000,
+      "endedAt": 1795849020000,
+      "seconds": 3000,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "rainy"
+    },
+    {
+      "id": "ddaec1f6-ec69-4122-b6a4-86a6fe5b518a",
+      "date": "2026-11-30",
+      "startedAt": 1796007120000,
+      "endedAt": 1796008620000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "rainy"
+    },
+    {
+      "id": "7dc30037-3d6b-4898-ba33-89832ebecfc3",
+      "date": "2026-11-30",
+      "startedAt": 1796034300000,
+      "endedAt": 1796035800000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "rainy"
+    },
+    {
+      "id": "1ba91b71-04b1-4b6d-8ce3-465000b62c37",
+      "date": "2026-12-01",
+      "startedAt": 1796094420000,
+      "endedAt": 1796095920000,
+      "seconds": 1500,
+      "taskTitle": "Computer Networks — subnetting practice",
+      "theme": "cozy"
+    },
+    {
+      "id": "2df66cd4-b952-4eca-a410-f9728b219d7a",
+      "date": "2026-12-01",
+      "startedAt": 1796112180000,
+      "endedAt": 1796113680000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "cozy"
+    },
+    {
+      "id": "0e75a0a4-9664-4581-a6ec-cbc7756dd426",
+      "date": "2026-12-01",
+      "startedAt": 1796120160000,
+      "endedAt": 1796123160000,
+      "seconds": 3000,
+      "taskTitle": "Client: Bloom Studio — landing page",
+      "theme": "cozy"
+    },
+    {
+      "id": "18cc9af0-4d86-498f-b5fe-8f826f1e5d16",
+      "date": "2026-12-02",
+      "startedAt": 1796180040000,
+      "endedAt": 1796183040000,
+      "seconds": 3000,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "rainy"
+    },
+    {
+      "id": "ee588a79-a320-4c34-ada7-b25cd641b25f",
+      "date": "2026-12-02",
+      "startedAt": 1796198760000,
+      "endedAt": 1796200260000,
+      "seconds": 1500,
+      "taskTitle": "Database Systems — SQL joins lab",
+      "theme": "rainy"
+    },
+    {
+      "id": "78ed8c14-b2f5-4074-9e46-2ee8d3e73e6f",
+      "date": "2026-12-02",
+      "startedAt": 1796207280000,
+      "endedAt": 1796208780000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — landing page",
+      "theme": "rainy"
+    },
+    {
+      "id": "b1cf5ff7-d867-4833-bb75-005257549248",
+      "date": "2026-12-04",
+      "startedAt": 1796353020000,
+      "endedAt": 1796354520000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — past paper questions",
+      "theme": "cozy"
+    },
+    {
+      "id": "d0a6604c-2497-4eaf-a75b-b25ae576e57d",
+      "date": "2026-12-04",
+      "startedAt": 1796370360000,
+      "endedAt": 1796371860000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — problem set",
+      "theme": "cozy"
+    },
+    {
+      "id": "99474262-1e99-42ec-beb8-039441995ef1",
+      "date": "2026-12-04",
+      "startedAt": 1796379660000,
+      "endedAt": 1796381160000,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "f39537a7-ba26-4692-82d2-e6221e076f0c",
+      "date": "2026-12-05",
+      "startedAt": 1796448060000,
+      "endedAt": 1796449560000,
+      "seconds": 1500,
+      "taskTitle": "Client: Bloom Studio — revisions",
+      "theme": "cozy"
+    },
+    {
+      "id": "0a558b78-3aca-47c9-a1a7-1eeba396b39f",
+      "date": "2026-12-06",
+      "startedAt": 1796534640000,
+      "endedAt": 1796536140000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — Atlas Café",
+      "theme": "cozy"
+    },
+    {
+      "id": "594f2693-c04d-4d00-9347-61188572d0f4",
+      "date": "2026-12-07",
+      "startedAt": 1796612220000,
+      "endedAt": 1796613720000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Financial Accounting",
+      "theme": "cozy"
+    },
+    {
+      "id": "336c070b-d79b-4b03-917f-a302728e9f63",
+      "date": "2026-12-07",
+      "startedAt": 1796637900000,
+      "endedAt": 1796639400000,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — menu page",
+      "theme": "cozy"
+    },
+    {
+      "id": "92581a4f-eb95-4dc3-bab2-043bf7853ae5",
+      "date": "2026-12-08",
+      "startedAt": 1796698980000,
+      "endedAt": 1796700480000,
+      "seconds": 1500,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "rainy"
+    },
+    {
+      "id": "a2451add-e7e4-4afc-a38a-955e6820b22c",
+      "date": "2026-12-08",
+      "startedAt": 1796716740000,
+      "endedAt": 1796718240000,
+      "seconds": 1500,
+      "taskTitle": "Data Structures — graph algorithms",
+      "theme": "rainy"
+    },
+    {
+      "id": "21da68e2-1736-4d3a-bbef-c0a5d209020a",
+      "date": "2026-12-08",
+      "startedAt": 1796725860000,
+      "endedAt": 1796727360000,
+      "seconds": 1500,
+      "taskTitle": "Send invoice — November client work",
+      "theme": "rainy"
+    },
+    {
+      "id": "d2217c3c-c9f8-4596-b3af-e25764b2912c",
+      "date": "2026-12-09",
+      "startedAt": 1796784960000,
+      "endedAt": 1796786460000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "47d1e9aa-ec40-4c58-af69-a2e2005b6eeb",
+      "date": "2026-12-09",
+      "startedAt": 1796802660000,
+      "endedAt": 1796804160000,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — lecture notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "467d6330-44e1-4cd0-a90d-df803fcf8435",
+      "date": "2026-12-09",
+      "startedAt": 1796812080000,
+      "endedAt": 1796815080000,
+      "seconds": 3000,
+      "taskTitle": "Client: Atlas Café — menu page",
+      "theme": "cozy"
+    },
+    {
+      "id": "7f248488-45bb-4608-bce9-2b89ec321dd0",
+      "date": "2026-12-10",
+      "startedAt": 1796871660000,
+      "endedAt": 1796873160000,
+      "seconds": 1500,
+      "taskTitle": "Technical Writing — assignment draft",
+      "theme": "cozy"
+    },
+    {
+      "id": "150ed265-7cea-4665-a276-21a19dd734d1",
+      "date": "2026-12-10",
+      "startedAt": 1796889120000,
+      "endedAt": 1796892120000,
+      "seconds": 3000,
+      "taskTitle": "Operating Systems — problem set",
+      "theme": "cozy"
+    },
+    {
+      "id": "c6f8c1a3-ed3f-4206-a247-1ff75f401004",
+      "date": "2026-12-10",
+      "startedAt": 1796898540000,
+      "endedAt": 1796900040000,
+      "seconds": 1500,
+      "taskTitle": "Pricing page copy — own studio",
+      "theme": "cozy"
+    },
+    {
+      "id": "6b05dbb2-fafb-4289-b18d-0d491b7daed6",
+      "date": "2026-12-11",
+      "startedAt": 1796957220000,
+      "endedAt": 1796958720000,
+      "seconds": 1500,
+      "taskTitle": "Online class — Marketing Fundamentals",
+      "theme": "cozy"
+    },
+    {
+      "id": "4ed03437-314c-4711-bee9-0adf947de1c6",
+      "date": "2026-12-11",
+      "startedAt": 1796976720000,
+      "endedAt": 1796979720000,
+      "seconds": 3000,
+      "taskTitle": "Discrete Maths — proof worksheet",
+      "theme": "cozy"
+    },
+    {
+      "id": "6ef6f40d-63a8-4eb4-904f-faa8fe268ad6",
+      "date": "2026-12-11",
+      "startedAt": 1796985060000,
+      "endedAt": 1796988060000,
+      "seconds": 3000,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "cozy"
+    },
+    {
+      "id": "757ed1b9-1b41-414d-97a8-7ae1454a95b5",
+      "date": "2026-12-12",
+      "startedAt": 1797053760000,
+      "endedAt": 1797055260000,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — homepage redesign",
+      "theme": "cozy"
+    },
+    {
+      "id": "829603a7-cd9f-4633-802f-6feff84decf2",
+      "date": "2026-12-12",
+      "startedAt": 1797077460000,
+      "endedAt": 1797080460000,
+      "seconds": 3000,
+      "taskTitle": "Upwork proposals — 3 sends",
+      "theme": "cozy"
+    },
+    {
+      "id": "060d178a-f205-4dcd-b432-ad3c7b8589a6",
+      "date": "2026-12-13",
+      "startedAt": 1797139320000,
+      "endedAt": 1797142320000,
+      "seconds": 3000,
+      "taskTitle": "Revenue sheet — monthly update",
+      "theme": "cozy"
+    },
+    {
+      "id": "e078406c-f457-4231-95eb-347348c13316",
+      "date": "2026-12-14",
+      "startedAt": 1797218340000,
+      "endedAt": 1797219840000,
+      "seconds": 1500,
+      "taskTitle": "Computer Networks — subnetting practice",
+      "theme": "cozy"
+    },
+    {
+      "id": "8fa2338f-d26d-4894-9b63-c883d4a7a6e1",
+      "date": "2026-12-14",
+      "startedAt": 1797242820000,
+      "endedAt": 1797245820000,
+      "seconds": 3000,
+      "taskTitle": "Client: Zainab Bakery — product gallery",
+      "theme": "cozy"
+    },
+    {
+      "id": "d77bf017-0fec-4c87-878f-0c79c435dad3",
+      "date": "2026-12-15",
+      "startedAt": 1797302185452,
+      "endedAt": 1797303685452,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — lecture + problem set",
+      "theme": "cozy"
+    },
+    {
+      "id": "1d1938c2-ad38-4709-b0bb-39da4effb1e8",
+      "date": "2026-12-15",
+      "startedAt": 1797304105452,
+      "endedAt": 1797305605452,
+      "seconds": 1500,
+      "taskTitle": "Operating Systems — lecture + problem set",
+      "theme": "cozy"
+    },
+    {
+      "id": "eb071b48-84b2-4cf7-8802-c364b9d582b7",
+      "date": "2026-12-15",
+      "startedAt": 1797306025452,
+      "endedAt": 1797307525452,
+      "seconds": 1500,
+      "taskTitle": "Reply to client — feedback notes",
+      "theme": "cozy"
+    },
+    {
+      "id": "2c0433aa-9989-4e34-ad39-dd73c99d9d79",
+      "date": "2026-12-15",
+      "startedAt": 1797307945452,
+      "endedAt": 1797309445452,
+      "seconds": 1500,
+      "taskTitle": "Client: Atlas Café — homepage redesign",
+      "theme": "cozy"
+    }
+  ],
+  "timer": {
+    "mode": "focus",
+    "running": false,
+    "endsAt": null,
+    "remainingSec": 1500,
+    "totalSec": 1500,
+    "startedAt": null,
+    "cycleFocusCount": 2
+  },
+  "exportedAt": "2026-12-15T04:45:38.751Z"
+}

@@ -14,6 +14,7 @@ const THEME_KEYS: Record<string, ThemeId> = {
   '2': 'rainy',
   '3': 'forest',
   '4': 'minimal',
+  '5': 'sky',
 }
 
 function isTypingTarget(target: EventTarget | null): boolean {

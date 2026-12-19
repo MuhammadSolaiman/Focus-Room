@@ -52,6 +52,16 @@ export const THEMES: RoomTheme[] = [
     swatch: 'linear-gradient(140deg, #fffdf8 0%, #e6dfd2 55%, #a8543a 100%)',
     dark: false,
   },
+  {
+    id: 'sky',
+    season: 'Spring',
+    name: 'Spring',
+    room: 'The Blue Room',
+    tagline: 'Clear sky. Calm blue focus.',
+    description: 'Soft white paper, quiet blue lines and a bright blue accent.',
+    swatch: 'linear-gradient(140deg, #e3eeff 0%, #7eaaf5 55%, #2f6fed 100%)',
+    dark: false,
+  },
 ]
 
 export function themeById(id: ThemeId): RoomTheme {

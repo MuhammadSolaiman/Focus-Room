@@ -90,6 +90,7 @@ function themeForDay(day: string, rng: () => number): ThemeId {
   let theme: ThemeId
   if (month === 11 || month === 0 || month === 9) theme = 'cozy'
   else if (month === 10) theme = 'rainy'
+  else if (month >= 2 && month <= 4) theme = 'sky'
   else theme = 'forest'
   if (rng() < 0.1) theme = theme === 'cozy' ? 'rainy' : 'cozy'
   return theme

@@ -167,7 +167,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.dataset.theme = preferences.theme
-    document.documentElement.style.colorScheme = preferences.theme === 'minimal' ? 'light' : 'dark'
+    document.documentElement.style.colorScheme = themeById(preferences.theme).dark ? 'dark' : 'light'
   }, [preferences.theme])
 
   useEffect(() => {

@@ -1,4 +1,4 @@
-export const THEME_IDS = ['cozy', 'rainy', 'forest', 'minimal'] as const
+export const THEME_IDS = ['cozy', 'rainy', 'forest', 'minimal', 'sky'] as const
 export type ThemeId = (typeof THEME_IDS)[number]
 
 export const MODES = ['focus', 'short', 'long'] as const

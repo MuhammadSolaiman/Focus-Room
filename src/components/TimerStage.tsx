@@ -137,7 +137,7 @@ export function TimerStage({
           <span aria-hidden="true">·</span>
           <kbd>s</kbd> skip
           <span aria-hidden="true">·</span>
-          <kbd>1–4</kbd> rooms
+          <kbd>1–5</kbd> rooms
         </p>
 
         <p className="sr-only" aria-live="polite" aria-atomic="true">
